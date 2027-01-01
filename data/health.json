@@ -1,29 +1,29 @@
 {
- "updated": "2027-01-01T12:46:44+05:30",
+ "updated": "2027-01-01T18:02:27+05:30",
  "sources": {
   "TPSC - Advertisements": {
    "url": "https://tpsc.tripura.gov.in/advertisement",
-   "last_run": "2027-01-01T12:46:44+05:30",
+   "last_run": "2027-01-01T18:02:27+05:30",
    "status": "error",
    "error": "robots.txt could not be read; skipped to stay polite",
-   "seconds": 55.6,
-   "consecutive_failures": 219
+   "seconds": 55.9,
+   "consecutive_failures": 220
   },
   "TPSC - Results and notices": {
    "url": "https://tpsc.tripura.gov.in/results",
-   "last_run": "2027-01-01T12:46:44+05:30",
+   "last_run": "2027-01-01T18:02:27+05:30",
    "status": "error",
    "error": "robots.txt could not be read; skipped to stay polite",
    "seconds": 0.0,
-   "consecutive_failures": 219
+   "consecutive_failures": 220
   },
   "TRB Tripura": {
    "url": "https://trb.tripura.gov.in/",
-   "last_run": "2027-01-01T12:46:44+05:30",
+   "last_run": "2027-01-01T18:02:27+05:30",
    "status": "error",
    "error": "robots.txt could not be read; skipped to stay polite",
    "seconds": 55.6,
-   "consecutive_failures": 219
+   "consecutive_failures": 220
   },
   "Tripura Police - Recruitment": {
    "url": "https://police.tripura.gov.in/recruitment",
